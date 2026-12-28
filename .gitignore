@@ -1,0 +1,6 @@
+.orders/
+.env
+.env.*
+*.basalt
+node_modules/
+__pycache__/

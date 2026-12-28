@@ -1,0 +1,7 @@
+# Allow Codex to dispatch work outside the sandbox: it needs access to the local Basalt server
+prefix_rule(
+    pattern = ["node", "dispatch.mjs"],
+    decision = "allow",
+    justification = "Dispatch work orders to the local model",
+    match = ["node dispatch.mjs 001", "node dispatch.mjs 001 fix1"],
+)
